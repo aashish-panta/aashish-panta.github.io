@@ -124,6 +124,11 @@ main.content { min-width: 0; }
 .cv-item .org { color: var(--muted); font-size: 0.92rem; }
 .cv-item ul { margin: 0.3rem 0 0; padding-left: 1.2rem; font-size: 0.93rem; }
 .placeholder { color: var(--faint); font-style: italic; }
+.cv-page { max-width: 960px; }
+.cv-embed {
+  width: 100%; height: 85vh; min-height: 600px;
+  border: 1px solid var(--rule); border-radius: 6px; display: block;
+}
 
 /* ---------- Lightbox ---------- */
 dialog.lightbox {
@@ -150,4 +155,5 @@ footer {
   .paper.has-figure { grid-template-columns: 1fr; }
   .thumb { max-width: 320px; }
   .topnav nav a { margin-left: 1rem; }
+  .cv-embed { height: 70vh; min-height: 420px; }
 }
